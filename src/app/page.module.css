@@ -1,0 +1,51 @@
+.container {
+  margin: 0;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.body * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.profile_style {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 280px;
+  height: 123px;
+  flex-direction: column;
+}
+
+.profile_style_check {
+  width: 16px;
+  height: 16px;
+}
+.profile_pic {
+  border-radius: 8px;
+  width: 264px;
+  height: 280px;
+}
+.profile_style_check {
+  width: 24px;
+  height: 24px;
+}
+.pofile_name {
+  font-size: 24px;
+}
+.name_des {
+  font-size: 15px;
+  color: grey;
+}
+.profile_hero {
+  display: flex;
+  align-items: center;
+}
